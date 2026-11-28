@@ -1,8 +1,9 @@
-pkgname=murmur
+pkgname=murmur-soundscape
 pkgver=0.1.0
 pkgrel=1
 pkgdesc='Ambient soundscape and white noise mixer for Omarchy'
 arch=('x86_64' 'aarch64')
+conflicts=('murmur')
 license=('MIT')
 depends=('qt6-base' 'qt6-declarative' 'qt6-multimedia' 'qt6-wayland' 'xdg-desktop-portal')
 makedepends=('gcc' 'make')
